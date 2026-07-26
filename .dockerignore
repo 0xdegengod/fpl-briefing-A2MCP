@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+*.log
+.tmp*
+.tmp-*
+coverage
+.DS_Store
+scripts
+DEPLOY.md
+README.md
